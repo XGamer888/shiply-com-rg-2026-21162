@@ -1,0 +1,47 @@
+{
+  "RL481528024470": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Michael Strauber, Kirschmatt 11, 79576 Weil am Rhein, Deutschland",
+    "receiver": "Kamli Šoltys, Fričkovce 199, 086 42 Fričkovce, Slovakia",
+    "price": "3.330,00 €",
+    "description": "Hersteller: Polaris<br>Typ: Ranger 700 6x6 EFI<br>Fahrgestelnummer: R07RF68AD7D436637<br>Erstzulassung: 20/06/2007<br>KM laut Vorbesitzer: 4247 km<br>Leistung: 29 kW (39 PS)<br>Hubraum: 683 cm³<br>Farbe: Grün<br><br>Das Buggy ist voll funktionsfähig, kein Umfaller oder Unfall.<br>Alle Papiere und Schlüssel sind im Lieferumfang enthalten.<br>Das Fahrzeug wurde kürzlich gewartet und ist sofort fahrbereit. Das Schneeschild wird ebenfalls mitgeliefert.",
+    "address": "Kamli Šoltys<br>Fričkovce 199<br>086 42 Fričkovce<br>Slovakia<br>Telefon: +421 908 546 772",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "29.12.2026",
+    "deliveryDate": "05.01.2027",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
